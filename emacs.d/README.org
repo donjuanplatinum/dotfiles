@@ -1,0 +1,10 @@
+;-*- mode: org -*-
+#+TITLE: Emacs Dotfile
+#+AUTHOR: Donjuanplatinum <donplat@barrensea.org>
+#+DATE: 2026/12/2
+
+* Intruduction
+** bindings
+| C-c r | set-mark-command |
+* packages
+
