@@ -5,6 +5,8 @@
 
 * Intruduction
 ** bindings
-| C-c r | set-mark-command |
+| Key binding | Description                 |
+| C-c r       | Start mark. As same as C-@. |
+| C-x C-b     | ibuffer                     |
 * packages
 

@@ -112,7 +112,7 @@ smex-items
 #site-lisp
 #lisp
 #init.el
-#custom.el
+custom.el
 # request
 request
 
@@ -124,3 +124,4 @@ persist
 rime
 
 *.~undo-tree~
+reference
