@@ -14,7 +14,7 @@
   (setq custom-file (expand-file-name "custom.el" user-emacs-directory))
   (load custom-file))
 
-;;; Configs.
+;;; Configs
 (delete-selection-mode 1)
 
 (electric-pair-mode 1)
@@ -26,5 +26,8 @@
 
 (setq make-backup-files nil)
 (setq auto-save-default nil)
+
+;;; Theme
+(load-theme 'tsdh-dark)
 
 (provide 'basic-conf)
