@@ -1,6 +1,9 @@
 ;;; init-corfu.el --- corfu config. -*- no-byte-compile: t; lexical-binding: t -*-
 (use-package corfu
   :defer t
+  :custom-face
+  (corfu-default ((t (:background "#C99AAA"
+				  :foreground "#282c34"))))
   :custom
   (corfu-cycle t)
   (corfu-preselect 'prompt)
