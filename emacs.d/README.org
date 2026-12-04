@@ -32,6 +32,8 @@ We use ~Gnus~ as the mail client.
 You should add ~Gnus~ config at ~my-conf.el~ like:
 
 #+begin_src emacs-lisp
+  (setq user-full-name "Your name"
+        user-mail-address "Your address")
   (setq gnus-select-method
         '(nnimap "mail-supporter"
   	       (nnimap-address "imap.xxx.org")
@@ -48,6 +50,8 @@ You should add ~Gnus~ config at ~my-conf.el~ like:
   ;; Archive outgoing email in Sent folder
   (setq gnus-message-archive-method '(nnimap "xxx.org")
       gnus-message-archive-group "[xxxorg]/Sent Mail")
+  ;; If you have a signature you can put it on $emacs_home/signature
+  (setq mail-signature-file (expand-file-name "signature" user-emacs-directory))
 #+end_src
 ** completion and minibuffer
 *** minibuffer completion

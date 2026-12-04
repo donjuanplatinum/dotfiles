@@ -16,6 +16,7 @@
 (require 'init-ibuffer)
 (require 'init-savehist)
 (require 'init-recentf)
+(require 'init-gnus)
 ;; Now we need `package'.
 (require 'package)
 (package-initialize)
