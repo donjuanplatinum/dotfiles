@@ -5,6 +5,7 @@
 
 * Intruduction
 ** bindings
+Basic bindings.
 | Key binding | Description                 |
 | C-c r       | Start mark. As same as C-@. |
 | C-x C-b     | ibuffer                     |
@@ -16,7 +17,8 @@ We use ~ibuffer~ instead of ~list-buffers~.
 
 | Key binding | Description                      |
 | / R         | sort and catogorize the buffers. |
-** completion
+** completion and minibuffer
+*** minibuffer completion
 We use ~vertico~ as the completion front-end such as ~M-x~,
 , ~find-file~ and so on.
 
@@ -30,7 +32,20 @@ For example for ~minibuffer completion~:
 - ~func~ -> ~axxx-func-bxxxx~
 - ~in .el ver~ -> ~init-vertico.el~
 
+*** buffer completion
 And for ~buffer completion~, we only enable ~corfu-auto~ in
 
 ~prog-mode~. But you could type ~C-M-i~ to manual trigger corfu completion.
 
+In ~corfu~ popup menu, there are also some good features:
+
+| Key binding             | Description                                                    |
+| C-M-i                   | copletion-at-point,will also trigger corfu front end manually. |
+| M-t (in corfu menu)     | Show documents in corfu menu                                   |
+| M-g (in corfu menu)     | Show the value/function's source code                          |
+| M-p/M-n (in corfu menu) | Scroll up/down the corfu document menu                         |
+
+*** marginalia
+We use ~marginalia~ to give some useful comments in minibuffer.
+
+You can type ~M-A~ in minibuffer to change the informations
