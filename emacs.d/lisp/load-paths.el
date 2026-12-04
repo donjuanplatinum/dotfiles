@@ -15,7 +15,7 @@
 ;; Emacs original
 (require 'init-ibuffer)
 (require 'init-savehist)
-
+(require 'init-recentf)
 ;; Now we need `package'.
 (require 'package)
 (package-initialize)
