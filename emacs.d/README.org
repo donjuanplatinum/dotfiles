@@ -24,8 +24,13 @@ We use ~corfu~ as the completion front-end in buffer.
 
 And we use ~orderless~ as the completion style.
 
-For example:
+For example for ~minibuffer completion~:
 
 - ~/h/d/g/e~ -> ~/home/donplat/git/emacs~
 - ~func~ -> ~axxx-func-bxxxx~
 - ~in .el ver~ -> ~init-vertico.el~
+
+And for ~buffer completion~, we only enable ~corfu-auto~ in
+
+~prog-mode~. But you could type ~C-M-i~ to manual trigger corfu completion.
+
