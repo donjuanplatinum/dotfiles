@@ -6,3 +6,4 @@
   :defer t
   :init
   (savehist-mode))
+(provide 'init-savehist)
