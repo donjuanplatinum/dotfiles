@@ -37,6 +37,8 @@ And for ~buffer completion~, we only enable ~corfu-auto~ in
 
 ~prog-mode~. But you could type ~C-M-i~ to manual trigger corfu completion.
 
+We also use ~orderless~ to support fuzz matching.
+
 In ~corfu~ popup menu, there are also some good features:
 
 | Key binding             | Description                                                    |
@@ -44,7 +46,11 @@ In ~corfu~ popup menu, there are also some good features:
 | M-t (in corfu menu)     | Show documents in corfu menu                                   |
 | M-g (in corfu menu)     | Show the value/function's source code                          |
 | M-p/M-n (in corfu menu) | Scroll up/down the corfu document menu                         |
+| M-SPC                   | Do not exit corfu menu and insert a space.               |
 
+Attention: If you want to match like "foo bar", a ~space~ may break the corfu menu.
+
+So you can just type ~M-SPC~.
 *** marginalia
 We use ~marginalia~ to give some useful comments in minibuffer.
 
