@@ -125,3 +125,5 @@ rime
 
 *.~undo-tree~
 reference
+
+my-conf.el

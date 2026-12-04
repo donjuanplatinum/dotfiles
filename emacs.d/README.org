@@ -13,6 +13,11 @@ Basic bindings.
 | M-g g       | consult-goto-line           |
 | M-y         | consult-yank-pop            |
 | C-s         | consult-line                |
+** user config
+There is a ~my-conf.el~ configuration file. You can add your own
+configs here such
+
+as Gnus, signature....
 * packages
 ** Original
 Emacs original packages which are enabled.
@@ -21,6 +26,29 @@ We use ~ibuffer~ instead of ~list-buffers~.
 
 | Key binding | Description                      |
 | / R         | sort and catogorize the buffers. |
+*** Gnus/smtp
+We use ~Gnus~ as the mail client.
+
+You should add ~Gnus~ config at ~my-conf.el~ like:
+
+#+begin_src emacs-lisp
+  (setq gnus-select-method
+        '(nnimap "mail-supporter"
+  	       (nnimap-address "imap.xxx.org")
+  	       (nnimap-server-port 993)
+  	       (nnimap-stream ssl)
+  	       (nnimap-user "xxx@xxx.org")
+  	       (nnimap-authenticator login)))
+  ;; You can also add second server
+  (setq gnus-secondary-seelect-methods
+        '((nnimap ...)))
+  ;; Set smtp
+  (setq message-send-mail-function 'smtpmail-send-it
+        smtpmail-default-smtp-server "imap.xxx.org")
+  ;; Archive outgoing email in Sent folder
+  (setq gnus-message-archive-method '(nnimap "xxx.org")
+      gnus-message-archive-group "[xxxorg]/Sent Mail")
+#+end_src
 ** completion and minibuffer
 *** minibuffer completion
 We use ~vertico~ as the completion front-end such as ~M-x~,

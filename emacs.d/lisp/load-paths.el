@@ -28,5 +28,7 @@
 ;; Search
 (require 'init-consult)
 
+;; user config
+(load (expand-file-name "my-conf.el" user-emacs-directory))
 ;;; End of require
 (provide 'load-path)
