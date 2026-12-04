@@ -6,6 +6,7 @@
 (add-to-list 'load-path (expand-file-name "lisp/basic" user-emacs-directory))
 (add-to-list 'load-path (expand-file-name "lisp/completion" user-emacs-directory))
 (add-to-list 'load-path (expand-file-name "lisp/emacs-original" user-emacs-directory))
+(add-to-list 'load-path (expand-file-name "lisp/search" user-emacs-directory))
 ;;; Require
 ;; Basic
 (require 'basic-key)
@@ -23,5 +24,9 @@
 (require 'init-orderless)
 (require 'init-corfu)
 (require 'init-vertico)
+
+;; Search
+(require 'init-consult)
+
 ;;; End of require
 (provide 'load-path)

@@ -9,6 +9,10 @@ Basic bindings.
 | Key binding | Description                 |
 | C-c r       | Start mark. As same as C-@. |
 | C-x C-b     | ibuffer                     |
+| C-x b       | consult-buffer              |
+| M-g g       | consult-goto-line           |
+| M-y         | consult-yank-pop            |
+| C-s         | consult-line                |
 * packages
 ** Original
 Emacs original packages which are enabled.
@@ -46,7 +50,7 @@ In ~corfu~ popup menu, there are also some good features:
 | M-t (in corfu menu)     | Show documents in corfu menu                                   |
 | M-g (in corfu menu)     | Show the value/function's source code                          |
 | M-p/M-n (in corfu menu) | Scroll up/down the corfu document menu                         |
-| M-SPC                   | Do not exit corfu menu and insert a space.               |
+| M-SPC                   | Do not exit corfu menu and insert a space.                     |
 
 Attention: If you want to match like "foo bar", a ~space~ may break the corfu menu.
 
@@ -55,3 +59,14 @@ So you can just type ~M-SPC~.
 We use ~marginalia~ to give some useful comments in minibuffer.
 
 You can type ~M-A~ in minibuffer to change the informations
+** search
+We use consult as for searching.
+
+| Key binding | Description                                    |
+| C-x b       | consult-buffer                                 |
+| M-g g       | consult-goto-line                              |
+| M-s s       | consult-line-multi but search all the buffers. |
+| C-s         | consult enhanced search                        |
+| M-s d       | like ~find~ command                            |
+| M-y         | consult enhanced yank pop                      |
+| C-c i       | consult enhnaced ~info~                        |
