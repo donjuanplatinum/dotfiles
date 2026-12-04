@@ -3,6 +3,18 @@
   :defer t
   :bind
   ("C-x C-b" . ibuffer)
-  :config
-  (setq ibuffer-show-empty-filter-groups nil))
+  :custom
+  (ibuffer-show-empty-filter-groups nil)
+  (ibuffer-saved-filter-groups
+   '(("ibuffer"
+      ("ELisp"
+       (mode . emacs-lisp-mode))
+      ("C / CPP"
+       (or
+	(mode . c-mode)
+	(mode . c-ts-mode)
+	(mode . c++-mode)
+	(mode . c++-ts-mode)))
+      ("Rust"
+       (mode . rust-ts-mode))))))
 (provide 'init-ibuffer)
