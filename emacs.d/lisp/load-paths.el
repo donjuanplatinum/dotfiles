@@ -20,6 +20,8 @@
 (package-initialize)
 
 ;; Completion
+(require 'init-orderless)
+(require 'init-corfu)
 (require 'init-vertico)
 ;;; End of require
 (provide 'load-path)
