@@ -32,6 +32,7 @@ We use ~Gnus~ as the mail client.
 You should add ~Gnus~ config at ~my-conf.el~ like:
 
 #+begin_src emacs-lisp
+  ;; As the name like yourname <Your address> in message-mode.
   (setq user-full-name "Your name"
         user-mail-address "Your address")
   (setq gnus-select-method
@@ -102,3 +103,25 @@ We use consult as for searching.
 | M-s d       | like ~find~ command                            |
 | M-y         | consult enhanced yank pop                      |
 | C-c i       | consult enhnaced ~info~                        |
+** Tools
+*** Git
+We use =magit= to manage Git.
+
+You could type ~C-x g~ to trigger =magit=. Additionally,
+
+I've set ~transient-default-level~ to ~7~ to show more options.
+
+Also, we use =git-gutter= which cloud show the =diff state= in line column.
+
+And we bind =git-gutter= to some key, which support some very useful jump command.
+
+We use =blamer= to show git-blame.
+
+| Key binding               | Description                                         |
+| C-c C-w (git-commit-mode) | generate-changelog text.                            |
+| C-x C-g                   | git-gutter (however default enable)                 |
+| C-x v =                   | show the diff hunk. (useful for show whats changed) |
+| C-x v s                   | stage current hunk.                           |
+| C-x v r                   | revert current hunk                                 |
+| C-x p/C-x n               | jump to previous/next hunk                      |
+

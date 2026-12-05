@@ -7,6 +7,7 @@
 (add-to-list 'load-path (expand-file-name "lisp/completion" user-emacs-directory))
 (add-to-list 'load-path (expand-file-name "lisp/emacs-original" user-emacs-directory))
 (add-to-list 'load-path (expand-file-name "lisp/search" user-emacs-directory))
+(add-to-list 'load-path (expand-file-name "lisp/tools" user-emacs-directory))
 ;;; Require
 ;; Basic
 (require 'basic-key)
@@ -29,6 +30,8 @@
 ;; Search
 (require 'init-consult)
 
+;; Tools
+(require 'init-git)
 ;; user config
 (load (expand-file-name "my-conf.el" user-emacs-directory))
 ;;; End of require
