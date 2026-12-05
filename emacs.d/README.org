@@ -4,6 +4,7 @@
 #+DATE: 2026/12/2
 
 * Intruduction
+You can type ~C-c C-v t~ to make some default configs to =my-conf.el=.
 ** bindings
 Basic bindings.
 | Key binding | Description                 |
@@ -27,11 +28,15 @@ We use ~ibuffer~ instead of ~list-buffers~.
 | Key binding | Description                      |
 | / R         | sort and catogorize the buffers. |
 *** Gnus/smtp
+:PROPERTIES:
+:HEADER-ARGS: :tangle my-conf.el :mkdirp yes
+:END:
 We use ~Gnus~ as the mail client.
 
 You should add ~Gnus~ config at ~my-conf.el~ like:
 
 #+begin_src emacs-lisp
+  ;;; my-conf.el --- user config  -*- lexical-binding: t; -*-
   ;; As the name like yourname <Your address> in message-mode.
   (setq user-full-name "Your name"
         user-mail-address "Your address")
@@ -53,6 +58,7 @@ You should add ~Gnus~ config at ~my-conf.el~ like:
       gnus-message-archive-group "[xxxorg]/Sent Mail")
   ;; If you have a signature you can put it on $emacs_home/signature
   (setq mail-signature-file (expand-file-name "signature" user-emacs-directory))
+  (provide 'my-conf)
 #+end_src
 ** completion and minibuffer
 *** minibuffer completion
