@@ -1,9 +1,11 @@
 ;;; init-ibuffer.el --- ibuffer set. -*- no-byte-compile: t; lexical-binding: t -*-
 (use-package ibuffer
+  :ensure nil
   :defer t
   :bind
   ("C-x C-b" . ibuffer)
   :custom
+  (ibuffer-human-readable-size t)
   (ibuffer-show-empty-filter-groups nil)
   (ibuffer-saved-filter-groups
    '(("ibuffer"
@@ -16,5 +18,9 @@
 	(mode . c++-mode)
 	(mode . c++-ts-mode)))
       ("Rust"
-       (mode . rust-ts-mode))))))
+       (mode . rust-ts-mode))
+      ("Org"
+       (mode . org-mode))
+      ("Dired"
+       (mode . dired-mode))))))
 (provide 'init-ibuffer)

@@ -3,6 +3,7 @@
 ;; Persist history over Emacs restarts.
 ;; Which could also use for `vertico'.
 (use-package savehist
+  :ensure nil
   :defer t
   :init
   (savehist-mode))

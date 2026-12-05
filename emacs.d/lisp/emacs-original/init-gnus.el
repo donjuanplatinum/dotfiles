@@ -1,5 +1,6 @@
 ;;; init-gnus.el --- gnus set. -*- no-byte-compile: t; lexical-binding: t -*-
 (use-package gnus
+  :ensure nil
   :defer t
   :init
   ;; Fork from spacemacs.
