@@ -113,7 +113,9 @@ I've set ~transient-default-level~ to ~7~ to show more options.
 
 Also, we use =git-gutter= which cloud show the =diff state= in line column.
 
-And we bind =git-gutter= to some key, which support some very useful jump command.
+And we bind =git-gutter= to some key, which support some very useful jump command and some git command.
+
+Such as: stage or revert some hunk without the whole file, Jump to next diff hunk.
 
 We use =blamer= to show git-blame.
 
